@@ -1,1 +1,1 @@
-data from API service
+data from service/store
