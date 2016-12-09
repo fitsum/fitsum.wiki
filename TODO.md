@@ -1,13 +1,12 @@
-ascii image
-pull from local datasource
+- from data
+
+- options
+ - vitals
+ - photo (ascii)
+ - resume
+  - link 
+  - show recent
 
 realtime
- - age update
- - geo
- - calendar
+ - age live update
 
-options
-- vitals
-- resume
- - show full/link to site
- - show frags
