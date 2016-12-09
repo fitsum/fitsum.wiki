@@ -1,5 +1,3 @@
-- data from service
-
 - options
  - resume
   - show full/link to site
@@ -8,5 +6,5 @@
 - realtime
   - geo (auth)
   - calendar (auth)
-
 - chat (auth)
+- data from service
