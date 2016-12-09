@@ -8,3 +8,4 @@
   - calendar (auth)
 - chat (auth)
 - data from service
+- actual node functionalities perhaps
