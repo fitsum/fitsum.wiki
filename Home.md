@@ -1,2 +1,2 @@
-- [TODO](../TODO)
-- [Long TODO](../LONG-TODO)
+- [TODO](TODO)
+- [Long TODO](LONG-TODO)
