@@ -1,15 +1,6 @@
-- from data
-
 - options
  - vitals
- - photo
-  - req (browsersync)
-  - various (current, happy, sad, bearded, clean)
+  - age 'live update'
  - resume
   - link 
   - show recent
-
-- realtime
- - age live update
-
-- integrate browsersync
