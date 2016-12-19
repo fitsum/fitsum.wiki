@@ -1,11 +1,4 @@
-- options
- - resume
-  - show full/link to site
-  - query 
-  - display printable (browser)
-- realtime
-  - geo (auth)
-  - calendar (auth)
-- chat (auth)
-- data from service
-- actual node functionalities perhaps
+ - photo
+  - req (browsersync)
+  - various (current, happy, sad, bearded, clean)
+- integrate browsersync
